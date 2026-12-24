@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "7.49.1.20261216"
+  version: "7.49.1.20261224"
 
 package:
   name: types-pycurl
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-pycurl/types_pycurl-${{ version }}.tar.gz
-  sha256: cb2286f527696cbc2b8c09cf875d1d6ebd0604426e30533d0f63a053903b9574
+  sha256: 51ba93803fdcba30c714641417656f67bd4d27d65d0116537d38c463cf0210dd
 
 build:
   number: 0
